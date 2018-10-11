@@ -1,4 +1,4 @@
-# RFID_Tool_Tracking_System
+![](https://cdn-1.eu.xmsymphony.com/33b5460e093ce810552ff2b273b603f8/contents/STZ1000016/STZ1000016%401.png)# RFID_Tool_Tracking_System
 
 ## Introduction
 The project was initiated as part of Tech challenge conducted by Unternehmertum at the Technical University of Munich. By the end of the competition (three months duration), the suggested prototype was completed and the working prototype was presented at the Demo Day. Team Nostos also won the Makerspace track of the Tech Challenge competition and also got invited by Mr. Matthias Friessnig, Managing Director - Makerspace, to implement the Nostos solution in Makerspace. The Nostos System keeps track of all the tools/personnal in the monitored area. The system has been implemented using a 5-level IoT Architecture and the user interface is accessible from any device which is capable of accessing a webpage.
